@@ -1,5 +1,8 @@
 # DE2AcPSO
 
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](pyproject.toml)
+
 Official MATLAB code accompanying the manuscript **"A Dual-Engine Compact Particle Swarm Optimization for High-Dimensional Expensive Optimization"**
 
 DE2AcPSO alternates a fit-gated restricted-quadratic local engine and an
